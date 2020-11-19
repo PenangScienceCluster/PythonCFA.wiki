@@ -1,0 +1,9 @@
+Welcome to the PythonCFA wiki!
+
+Here are all the documents and scripts necessary to run our iteration of a Python course.
+
+We are initially splitting the course material by levels (introduction, intermediate, advance) according to the complexity of the material we are covering. Because different people may have different definitions for what is considered introductory or advanced material, we would like to highlight that they are simply arranged according to the progression in complexity.
+
+As much as is reasonable, we will try to link to as many elements in the Malaysian school syllabus as possible so students will have easy access to reference materials. Material not covered in the syllabus will be supplemented by the material within this repository.
+
+We also aim to make the material easy to learn, with seamless coherence between each major courses even if they are covered by different class facilitators. This will ensure less redundancy in coverage of materials, and instructors in each section can focus briefly on revision of previous material rather than teaching them again.
