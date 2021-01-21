@@ -1,6 +1,6 @@
 # Stuff to download
 
-To ensure we have more time to learn, and field questions during class sessions, it is recommended that you download and install the following programs to the best of your abilities.
+To ensure we have more time to learn, and field questions during class sessions, it is recommended that you download the following programs.
 
 ## Anaconda
 
