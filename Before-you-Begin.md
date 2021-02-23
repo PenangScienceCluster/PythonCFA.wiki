@@ -8,7 +8,7 @@ Select your appropriate operating system and download the 64-bit edition of Anac
 
 https://www.anaconda.com/products/individual
 
-The default in the installer are perfectly fine.
+The default options in the installer are adequate for this course.
 
 ## Visual Studio Code
 
@@ -16,7 +16,7 @@ Select the 64 bit edition for your operating system from the following link:
 
 https://code.visualstudio.com/Download
 
-The default options in the installer are perfectly fine.
+The default options in the installer are adequate for this course.
 
 ## Class Notes
 
