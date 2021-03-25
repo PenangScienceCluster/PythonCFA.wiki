@@ -11,3 +11,7 @@ We also aim to make the material easy to learn, with seamless coherence between 
 # Start Here
 
 We have a straightforward landing page [here](https://github.com/PenangScienceCluster/PythonCFA/wiki/Before-you-Begin) for anyone who is about to attend classes with instructors. You are of course welcomed to go through the materials on your own if you don't want to wait!
+
+# Grading Rubrics for Projects
+
+Once you have completed the introductory class, you may be assigned projects. At present, we have designed one mini-project which may be graded based upon the rubrics found [here](https://github.com/PenangScienceCluster/PythonCFA/wiki/Grading-Rubric-for-Python-Coding-Challenge).
