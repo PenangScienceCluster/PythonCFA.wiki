@@ -1,6 +1,6 @@
-# Python Mini Challenge 2021
+# Python Coding Challenge 2021
 
-Here is our suggested rubric for scoring students on their Python mini challenge.
+Here is our suggested rubric for scoring students on their Python Coding Challenge.
 
 |  | Poor (1) | Average (2) | Good (3) |
 | :-- | :-- | :-- | :-- |
