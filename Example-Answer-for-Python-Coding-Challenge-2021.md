@@ -1,3 +1,5 @@
+Here is our suggested coding answer for the teachers' to refer to for the Python Coding Challenge.
+
 #!/usr/bin/env python
 
 import random
