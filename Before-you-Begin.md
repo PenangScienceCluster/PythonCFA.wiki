@@ -10,7 +10,11 @@ https://code.visualstudio.com/Download
 
 Please note that we are _not_ using Visual Studio, which is a different programme. Make sure you are downloading and installing Visual Studio _Code_.
 
+Since VS Code is a desktop-based IDE, we recommend you install it on a laptop, or a desktop computer. You may try installing it on other types of devices (tablets, phones, etc), but that use-case is not recommended. 
+
 The default options in the installer are adequate for this course.
+
+If you have a Raspberry Pi, follow the instructions [here](https://code.visualstudio.com/docs/setup/raspberry-pi) to install it on your device.
 
 ## Anaconda
 
