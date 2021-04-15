@@ -30,4 +30,4 @@ If you are using a Raspberry Pi, you may skip installing Anaconda, due to the ha
 
 You can download the PDF ([standard A4](https://github.com/PenangScienceCluster/PythonCFA/raw/main/intro/docs/python_course.pdf) size, or the [booklet](https://github.com/PenangScienceCluster/PythonCFA/raw/main/intro/docs/python_course-booklet.pdf) if you want to print it) or the editable fodt file for our class [here](https://github.com/PenangScienceCluster/PythonCFA/tree/main/intro/docs). If you are feeling adventurous, try cloning our repository so you are always kept up to date with the latest changes!
 
-Session on the use of Anaconda with other IDEs may be modified in your class session depending on the level of understanding of the class.
+Session on the use of Anaconda with other IDEs may be modified in your class session depending on the time limitations, and requirements of the class.
