@@ -14,4 +14,4 @@ We have a straightforward landing page [here](https://github.com/PenangScienceCl
 
 # Grading Rubrics for Projects
 
-Once you have completed the introductory class, you may be assigned projects. At present, we have designed one mini-project which may be graded based upon the rubrics found [here](https://github.com/PenangScienceCluster/PythonCFA/wiki/Grading-Rubric-for-Python-Coding-Challenge).
+Once you have completed the introductory class, you may be assigned projects. At present, we have designed one mini-project which may be graded based upon the rubrics found [here](https://github.com/PenangScienceCluster/PythonCFA/wiki/Grading-Rubric-for-the-Python-Coding-Challenge).
