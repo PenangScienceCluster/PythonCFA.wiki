@@ -15,3 +15,5 @@ We have a straightforward landing page [here](https://github.com/PenangScienceCl
 # Grading Rubrics for Projects
 
 Once you have completed the introductory class, you may be assigned projects. At present, we have designed one mini-project which may be graded based upon the rubrics found [here](https://github.com/PenangScienceCluster/PythonCFA/wiki/Suggested-Scoring-Rubric-for-the-Projects).
+
+Our grading rubric has been improved upon to address potential usage of AI text completion and coding software that would be able to generate code that directly targets programming lessons like the ones used here. Students are now expected to also learn how to write proper documentation for their code, and also to use git-based project management tools alongside group members to score higher.
