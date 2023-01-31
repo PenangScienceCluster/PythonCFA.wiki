@@ -12,3 +12,11 @@ Here is our suggested rubric for scoring on projects created with Python. Elemen
 | Improvements | No improvements based upon the upstream project was made. | At least one area of improvement was made to the project based on the upstream project it is based on. | Project was improved upon above and beyond what was expected of the learner. |
 | Elements | Included none of the following elements: <ul><li>Random function</li><li>Variables</li><li>Integers</li><li>Input/Output</li><li>Print</li><li>While loops</li><li>If/Else statements</li> | Included some of the following elements: <ul><li>Random function</li><li>Variables</li><li>Integers</li><li>Input/Output</li><li>Print</li><li>While loops</li><li>If/Else statements</li> | Included all of the following elements: <ul><li>Random function</li><li>Variables</li><li>Integers</li><li>Input/Output</li><li>Print</li><li>While loops</li><li>If/Else statements</li> |
 | Presentation | No clear explanation provided. | Presentation is mostly understandable, but missing crucial details that require further clarification. | Provides a clear and thorough explanation of the project such that no additional questions are required. |
+
+Additional scoring rubric for group efforts:
+
+|  | Poor (1) | Average (2) | Good (3) |
+| :-- | :-- | :-- | :-- |
+| Bug Reports | No bug reporting ever used to address issues. | Bug reports filed, but lack actionable details. | Bug reports used to highlight important issues with proper debugging information for developers to attempt to duplicate. |
+| Pull Requests | No usage of pull request feature. | Usage of pull request feature not done appropriately to address issues. | Proper use of pull request feature that allows improvements to the project efficiently. |
+| Merge | No merging of branches or pull requests. | Improper merging of branches or pull requests resulting in faulty code. | Proper usage of merging of branches and pull requests that improves the main project branch without causing unexpected faults.
