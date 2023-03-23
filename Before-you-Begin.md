@@ -24,7 +24,7 @@ https://www.anaconda.com/products/individual
 
 The default options in the installer are adequate for this course.
 
-If you are using a Raspberry Pi, you may skip installing Anaconda, due to the hardware limitations of the platform.
+If you are using a Raspberry Pi, or a computer where performance is unsatisfactory, you may skip installing Anaconda, due to the hardware limitations of the platform, and install [Miniconda](https://docs.conda.io/en/latest/miniconda.html) instead.
 
 ## Class Notes
 
